@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page settings -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="pageTitle">Noir Detailing | Premium Car Care in Amsterdam</title>
+  <meta name="description" content="Premium auto detailing in Amsterdam: ceramic coating, paint correction and interior care." data-i18n-content="pageDescription">
+
+  <!-- Fonts from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Browser tab icon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Our own stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="logo">NOIR<span>.</span></a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#gallery" data-i18n="navGallery">Gallery</a></li>
+          <li><a href="#reviews" data-i18n="navReviews">Reviews</a></li>
+          <li><a href="#about" data-i18n="navAbout">About Us</a></li>
+          <li><a href="#pricing" data-i18n="navPricing">Pricing</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <label class="sr-only" for="languageSelect" data-i18n="languageLabel">Choose language</label>
+      <select class="language-select" id="languageSelect" aria-label="Choose language" data-i18n-aria-label="languageLabel">
+        <option value="en">English</option>
+        <option value="pl">Polski</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="nl">Nederlands</option>
+      </select>
+
+      <a href="#contact" class="btn btn-gold nav-cta" data-i18n="bookNow">Book Now</a>
+      <!-- Hamburger button (visible only on phones) -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" data-i18n-aria-label="menuOpen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HOME (HERO) ===== -->
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-i18n="heroEyebrow">Premium Car Care · Amsterdam</p>
+          <h1 class="reveal"><span data-i18n="heroTitleStart">Your car,</span><br><em data-i18n="heroTitleEm">flawless</em><span data-i18n="heroTitleEnd"> again.</span></h1>
+          <p class="hero-text reveal" data-i18n="heroText">
+            Hand-crafted detailing, ceramic coatings and paint correction
+            for drivers who notice every detail.
+          </p>
+          <div class="hero-buttons reveal">
+            <a href="#contact" class="btn btn-gold" data-i18n="bookAppointment">Book an Appointment</a>
+            <a href="#services" class="btn btn-outline" data-i18n="exploreServices">Explore Services</a>
+          </div>
+
+          <div class="hero-stats reveal">
+            <div><strong data-count="1200">0</strong><span data-i18n="statCars">Cars detailed</span></div>
+            <div><strong data-count="9">0</strong><span data-i18n="statExperience">Years of experience</span></div>
+            <div><strong data-count="4.9" data-decimals="1">0</strong><span data-i18n="statRating">Demo rating</span></div>
+          </div>
+          <p class="stats-note reveal"><span class="demo-tag">Demo</span> <span data-i18n="statsNote">Fictional figures and rating, not real business data.</span></p>
+        </div>
+
+        <div class="hero-showcase reveal" data-tilt>
+          <div class="hero-orbit hero-orbit-one"></div>
+          <div class="hero-orbit hero-orbit-two"></div>
+          <div class="hero-showcase-card">
+            <img
+              src="images/water-beads.svg"
+              alt="Water beading on dark coated paint"
+              data-i18n-alt="heroVisualAlt"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="showcase-topline">
+              <span class="showcase-live-dot"></span>
+              <span data-i18n="heroVisualKicker">THE ART OF DETAILING</span>
+            </div>
+            <div class="showcase-bottom">
+              <span class="showcase-label" data-i18n="heroVisualLabel">CRAFTED BY HAND</span>
+              <h2 data-i18n="heroVisualTitle">A finish worth looking back at.</h2>
+            </div>
+          </div>
+          <div class="showcase-float-card">
+            <span class="showcase-shield" aria-hidden="true">✦</span>
+            <span data-i18n="heroVisualBadge">Precision in every layer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="servicesEyebrow">What we do</p>
+          <h2 data-i18n="servicesTitle">Services crafted for perfection</h2>
+          <p data-i18n="servicesIntro">Every car is treated by hand, with professional products and an eye for detail.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card reveal" data-tilt>
+            <div class="card-icon">✦</div>
+            <h3 data-i18n="serviceExteriorTitle">Exterior Detailing</h3>
+            <p data-i18n="serviceExteriorText">Two-bucket hand wash, decontamination, clay treatment and a deep gloss wax finish.</p>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-icon">◈</div>
+            <h3 data-i18n="serviceInteriorTitle">Interior Deep Clean</h3>
+            <p data-i18n="serviceInteriorText">Steam cleaning, leather care, carpet extraction and odour removal for a showroom cabin.</p>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-icon">◆</div>
+            <h3 data-i18n="serviceCeramicTitle">Ceramic Coating</h3>
+            <p data-i18n="serviceCeramicText">Up to 5 years of protection against rain, salt and UV, with an incredible mirror shine.</p>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-icon">✧</div>
+            <h3 data-i18n="servicePaintTitle">Paint Correction</h3>
+            <p data-i18n="servicePaintText">Machine polishing removes swirls, scratches and holograms to restore deep, clear paint.</p>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-icon">❖</div>
+            <h3 data-i18n="serviceWheelsTitle">Wheel &amp; Rim Care</h3>
+            <p data-i18n="serviceWheelsText">Iron fallout removal, barrel cleaning and a protective coating for your wheels.</p>
+          </article>
+          <article class="card reveal" data-tilt>
+            <div class="card-icon">✺</div>
+            <h3 data-i18n="serviceMobileTitle">Mobile Service</h3>
+            <p data-i18n="serviceMobileText">We come to your home or office anywhere in the Amsterdam region. Water and power included.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="section section-dark" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="galleryEyebrow">Gallery preview</p>
+          <h2 data-i18n="galleryTitle">Details that make the difference</h2>
+          <p data-i18n="galleryIntro">These sample illustrations are for preview only. Replace them with photos of your own completed work before publishing.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <img
+              src="images/paint-gloss.svg"
+              alt="Dark sports car with a mirror-like reflection"
+              data-i18n-alt="galleryAlt1"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="gallery-caption">
+              <span data-i18n="galleryLabel1">Paint correction</span>
+              <h3 data-i18n="galleryCaption1">Deep, mirror-like gloss</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="images/on-the-road.svg"
+              alt="Sports car driving at night with light trails"
+              data-i18n-alt="galleryAlt2"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="gallery-caption">
+              <span data-i18n="galleryLabel2">Exterior detailing</span>
+              <h3 data-i18n="galleryCaption2">Ready for the road</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="images/premium-finish.svg"
+              alt="Front view of a dark sports car with its headlights on"
+              data-i18n-alt="galleryAlt3"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="gallery-caption">
+              <span data-i18n="galleryLabel3">Premium finish</span>
+              <h3 data-i18n="galleryCaption3">Care in every detail</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="images/water-beads.svg"
+              alt="Water beading on dark coated paint"
+              data-i18n-alt="galleryAlt4"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="gallery-caption">
+              <span data-i18n="galleryLabel4">Ceramic protection</span>
+              <h3 data-i18n="galleryCaption4">Protection with a shine</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="images/showroom.svg"
+              alt="Dark sports car in a showroom under light strips"
+              data-i18n-alt="galleryAlt5"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="gallery-caption">
+              <span data-i18n="galleryLabel5">Showroom finish</span>
+              <h3 data-i18n="galleryCaption5">Made to turn heads</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <img
+              src="images/hand-wash.svg"
+              alt="Wash mitt and foam on a dark car panel"
+              data-i18n-alt="galleryAlt6"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="gallery-caption">
+              <span data-i18n="galleryLabel6">Hand-finished care</span>
+              <h3 data-i18n="galleryCaption6">Clean down to the last detail</h3>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CUSTOMER REVIEWS ===== -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="reviewsEyebrow">Kind words</p>
+          <h2 data-i18n="reviewsTitle">Care that speaks for itself</h2>
+          <p data-i18n="reviewsDisclaimer">All reviews below are fictional examples, not real customer testimonials. Replace them with genuine feedback before publishing.</p>
+        </div>
+
+        <div class="reviews-carousel" id="reviewsCarousel" role="region" aria-roledescription="carousel" data-i18n-aria-roledescription="reviewsCarouselRole" aria-label="Customer reviews" data-i18n-aria-label="reviewsCarouselLabel">
+          <div class="reviews-grid review-group" role="group" aria-roledescription="slide" data-i18n-aria-roledescription="reviewSlideRole" aria-label="Reviews 1 to 3 of 9" data-i18n-aria-label="reviewsGroup1">
+            <article class="review-card reveal">
+              <span class="demo-tag" data-i18n="reviewDemoTag">Demo – fictional review</span>
+              <div class="review-stars" role="img" aria-label="5 out of 5 stars" data-i18n-aria-label="fiveStars">★★★★★</div>
+              <blockquote data-i18n="reviewQuote1">
+                “The paint looks better than the day I bought the car. The whole experience was thoughtful and professional.”
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">J</span>
+                <div>
+                  <h3>Jamie R.</h3>
+                  <p data-i18n="reviewService1">Paint correction</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <span class="demo-tag" data-i18n="reviewDemoTag">Demo – fictional review</span>
+              <div class="review-stars" role="img" aria-label="5 out of 5 stars" data-i18n-aria-label="fiveStars">★★★★★</div>
+              <blockquote data-i18n="reviewQuote2">
+                “Friendly team, clear communication and a beautiful finish. My car came back spotless inside and out.”
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">M</span>
+                <div>
+                  <h3>Michael T.</h3>
+                  <p data-i18n="reviewService2">Interior and exterior detail</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <span class="demo-tag" data-i18n="reviewDemoTag">Demo – fictional review</span>
+              <div class="review-stars" role="img" aria-label="5 out of 5 stars" data-i18n-aria-label="fiveStars">★★★★★</div>
+              <blockquote data-i18n="reviewQuote3">
+                “The ceramic coating gives the car an incredible shine, and it is so much easier to keep clean. Highly recommended.”
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">S</span>
+                <div>
+                  <h3>Sophie L.</h3>
+                  <p data-i18n="reviewService3">Ceramic coating</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="reviews-grid review-group" role="group" aria-roledescription="slide" data-i18n-aria-roledescription="reviewSlideRole" aria-label="Reviews 4 to 6 of 9" data-i18n-aria-label="reviewsGroup2" hidden>
+            <article class="review-card reveal">
+              <span class="demo-tag" data-i18n="reviewDemoTag">Demo – fictional review</span>
+              <div class="review-stars" role="img" aria-label="5 out of 5 stars" data-i18n-aria-label="fiveStars">★★★★★</div>
+              <blockquote data-i18n="reviewQuote4">
+                “Booking was easy, the price was clear, and the finish on my car was fantastic. I will definitely be back.”
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">A</span>
+                <div>
+                  <h3>Alex P.</h3>
+                  <p data-i18n="reviewService4">Exterior detailing</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <span class="demo-tag" data-i18n="reviewDemoTag">Demo – fictional review</span>
+              <div class="review-stars" role="img" aria-label="5 out of 5 stars" data-i18n-aria-label="fiveStars">★★★★★</div>
+              <blockquote data-i18n="reviewQuote5">
+                “They took great care of the leather seats and got every corner clean. The interior feels brand new.”
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">D</span>
+                <div>
+                  <h3>Daniel K.</h3>
+                  <p data-i18n="reviewService5">Interior deep clean</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <span class="demo-tag" data-i18n="reviewDemoTag">Demo – fictional review</span>
+              <div class="review-stars" role="img" aria-label="5 out of 5 stars" data-i18n-aria-label="fiveStars">★★★★★</div>
+              <blockquote data-i18n="reviewQuote6">
+                “The team explained every step and treated my car with real care. The polished finish looks amazing in the sun.”
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">E</span>
+                <div>
+                  <h3>Emma W.</h3>
+                  <p data-i18n="reviewService6">Paint correction</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="reviews-grid review-group" role="group" aria-roledescription="slide" data-i18n-aria-roledescription="reviewSlideRole" aria-label="Reviews 7 to 9 of 9" data-i18n-aria-label="reviewsGroup3" hidden>
+            <article class="review-card reveal">
+              <span class="demo-tag" data-i18n="reviewDemoTag">Demo – fictional review</span>
+              <div class="review-stars" role="img" aria-label="5 out of 5 stars" data-i18n-aria-label="fiveStars">★★★★★</div>
+              <blockquote data-i18n="reviewQuote7">
+                “The coating makes washing so much easier, and the water beads beautifully. Excellent attention to detail.”
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">O</span>
+                <div>
+                  <h3>Oliver B.</h3>
+                  <p data-i18n="reviewService7">Ceramic coating</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <span class="demo-tag" data-i18n="reviewDemoTag">Demo – fictional review</span>
+              <div class="review-stars" role="img" aria-label="5 out of 5 stars" data-i18n-aria-label="fiveStars">★★★★★</div>
+              <blockquote data-i18n="reviewQuote8">
+                “A really professional service from start to finish. They even helped me choose the right package for my car.”
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">N</span>
+                <div>
+                  <h3>Noor H.</h3>
+                  <p data-i18n="reviewService8">Signature detail</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <span class="demo-tag" data-i18n="reviewDemoTag">Demo – fictional review</span>
+              <div class="review-stars" role="img" aria-label="5 out of 5 stars" data-i18n-aria-label="fiveStars">★★★★★</div>
+              <blockquote data-i18n="reviewQuote9">
+                “I brought in a car that needed some love and got back a spotless, glossy finish. Great work and friendly people.”
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">L</span>
+                <div>
+                  <h3>Lucas F.</h3>
+                  <p data-i18n="reviewService9">Full detail</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="review-controls">
+            <button class="btn btn-outline review-control" id="reviewsPrevious" type="button" aria-label="Show previous reviews" data-i18n-aria-label="reviewsPrevious">←</button>
+            <p class="review-page-indicator" id="reviewPageIndicator">Reviews 1–3 of 9</p>
+            <button class="btn btn-outline review-control" id="reviewsPause" type="button" aria-pressed="false">Pause</button>
+            <button class="btn btn-outline review-control" id="reviewsNext" type="button" aria-label="Show next reviews" data-i18n-aria-label="reviewsNext">→</button>
+          </div>
+          <p class="sr-only" id="reviewsAnnouncement" role="status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT US ===== -->
+    <section class="section section-dark" id="about">
+      <div class="container about">
+        <div class="about-visual reveal">
+          <div class="about-frame">
+            <img
+              src="images/wheel.svg"
+              alt="Polished alloy wheel with a gold brake caliper"
+              data-i18n-alt="aboutImageAlt"
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="about-badge" data-i18n="aboutBadge">Since 2017</span>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <p class="eyebrow" data-i18n="aboutEyebrow">About us</p>
+          <h2 data-i18n="aboutTitle">Passion for perfection, Dutch precision.</h2>
+          <p data-i18n="aboutText">
+            Noir Detailing started in a small garage in Amsterdam-Noord with one simple idea:
+            treat every car as if it were our own. Today our certified team takes care of
+            daily drivers, classics and supercars across North Holland.
+          </p>
+          <ul class="checklist">
+            <li data-i18n="aboutPoint1">Certified ceramic coating installers</li>
+            <li data-i18n="aboutPoint2">Eco-friendly, pH-neutral products</li>
+            <li data-i18n="aboutPoint3">Fully insured — your car is in safe hands</li>
+            <li data-i18n="aboutPoint4">Satisfaction guarantee on every job</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline" data-i18n="aboutButton">Meet the Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="pricingEyebrow">Pricing</p>
+          <h2 data-i18n="pricingTitle">Transparent packages</h2>
+          <p data-i18n="pricingIntro">All prices include 21% VAT. Final price may vary with vehicle size and condition.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <h3 data-i18n="packageEssential">Essential</h3>
+            <p class="price"><span>€</span>89</p>
+            <p class="price-note" data-i18n="duration2Hours">approx. 2 hours</p>
+            <ul>
+              <li data-i18n="essentialFeature1">Exterior hand wash</li>
+              <li data-i18n="essentialFeature2">Wheels &amp; tyres cleaned</li>
+              <li data-i18n="essentialFeature3">Interior vacuum</li>
+              <li data-i18n="essentialFeature4">Windows inside &amp; out</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-i18n="chooseEssential">Choose Essential</a>
+          </div>
+
+          <div class="price-card featured reveal">
+            <span class="ribbon" data-i18n="mostPopular">Most Popular</span>
+            <h3 data-i18n="packageSignature">Signature</h3>
+            <p class="price"><span>€</span>249</p>
+            <p class="price-note" data-i18n="duration5Hours">approx. 5 hours</p>
+            <ul>
+              <li data-i18n="signatureFeature1">Everything in Essential</li>
+              <li data-i18n="signatureFeature2">Clay bar decontamination</li>
+              <li data-i18n="signatureFeature3">Leather clean &amp; condition</li>
+              <li data-i18n="signatureFeature4">6-month sealant protection</li>
+            </ul>
+            <a href="#contact" class="btn btn-gold btn-block" data-i18n="chooseSignature">Choose Signature</a>
+          </div>
+
+          <div class="price-card reveal">
+            <h3 data-i18n="packageCeramic">Ceramic Pro</h3>
+            <p class="price"><span>€</span>899</p>
+            <p class="price-note" data-i18n="durationDays">1–2 days</p>
+            <ul>
+              <li data-i18n="ceramicFeature1">Everything in Signature</li>
+              <li data-i18n="ceramicFeature2">One-step paint correction</li>
+              <li data-i18n="ceramicFeature3">5-year ceramic coating</li>
+              <li data-i18n="ceramicFeature4">Free maintenance wash</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-i18n="chooseCeramic">Choose Ceramic Pro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section-dark" id="contact">
+      <div class="container contact">
+        <div class="contact-info reveal">
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">Book your detail today</h2>
+          <p data-i18n="contactIntro">Send us a message and we will reply within 24 hours with a personal quote.</p>
+
+          <ul class="contact-list">
+            <li><span data-i18n="contactAddress">Address</span>Sample Street 1, 0000 AA Amsterdam</li>
+            <li><span data-i18n="contactPhone">Phone</span>+31 00 000 0000</li>
+            <li><span data-i18n="contactEmail">Email</span>hello@example.com</li>
+            <li><span data-i18n="contactHours">Hours</span><span data-i18n="contactHoursValue">Mon – Sat, 08:00 – 18:00</span></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <label>
+              <span data-i18n="formName">Name</span>
+              <input type="text" name="name" placeholder="Your name" data-i18n-placeholder="formNamePlaceholder" required>
+            </label>
+            <label>
+              <span data-i18n="formEmail">Email</span>
+              <input type="email" name="email" placeholder="you@example.com" data-i18n-placeholder="formEmailPlaceholder" required>
+            </label>
+          </div>
+          <label>
+            <span data-i18n="formPackage">Package</span>
+            <select name="package">
+              <option data-i18n="formPackageEssential">Essential – €89</option>
+              <option selected data-i18n="formPackageSignature">Signature – €249</option>
+              <option data-i18n="formPackageCeramic">Ceramic Pro – €899</option>
+              <option data-i18n="formPackageUnsure">Not sure yet</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="formMessage">Message</span>
+            <textarea name="message" rows="4" placeholder="Tell us about your car..." data-i18n-placeholder="formMessagePlaceholder"></textarea>
+          </label>
+          <p class="form-note" data-i18n="formDemoNote">Demo only — this form does not send messages.</p>
+          <button type="submit" class="btn btn-gold btn-block" data-i18n="formSubmit">Send Request</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">NOIR<span>.</span></a>
+      <p>© <span id="year"></span> Noir Detailing Amsterdam · <span data-i18n="footerCompanyNumber">KvK 00000000</span> · <span data-i18n="footerDemo">Demo website</span></p>
+    </div>
+  </footer>
+
+  <!-- Our JavaScript (loaded at the end so the HTML is ready first) -->
+  <script src="script.js"></script>
+</body>
+</html>
